@@ -1,0 +1,14 @@
+{"ts": "2026-12-03T01:02:10Z", "level": "info", "msg": "request completed", "status": 200, "ip": "203.0.113.10", "path": "/", "duration_ms": 45.2}
+{"ts": "2026-12-03T01:02:25Z", "level": "info", "msg": "request completed", "status": 200, "ip": "198.51.100.23", "path": "/products", "duration_ms": 118.7}
+{"timestamp": "2026-12-03T01:03:01+00:00", "severity": "warning", "message": "slow query", "duration": 1.42}
+{"ts": 1796259780, "level": "info", "msg": "epoch-seconds timestamp example", "status": 200, "path": "/api/health", "latency_ms": 4.1}
+{"ts": 1796259840000, "level": "error", "msg": "epoch-milliseconds timestamp example", "status": 500, "ip": "192.0.2.55", "path": "/api/orders", "duration_ms": 980.0}
+{"@timestamp": "2026-12-03T01:05:00Z", "level": "info", "message": "user login", "ip": "203.0.113.77", "path": "/login", "status_code": 302, "latency_ms": 180.5}
+{"ts": "2026-12-03T01:06:33Z", "level": "debug", "msg": "cache warmup tick"}
+{"ts": "2026-12-03T02:00:12Z", "level": "error", "msg": "payment gateway timeout", "status": 504, "ip": "198.51.100.23", "path": "/checkout", "duration": 5.0}
+{"ts": "2026-12-03T02:01:45Z", "level": "info", "msg": "request completed", "status": 404, "client_ip": "198.51.100.99", "url": "/wp-login.php", "duration_ms": 6.3}
+{"time": "2026-12-03T02:03:20Z", "severity": "info", "msg": "request completed", "status": 201, "remote_addr": "203.0.113.10", "request_path": "/cart", "duration_ms": 210.9}
+{"ts": "2026-12-03T02:05:58Z", "level": "critical", "msg": "disk usage above 90 percent"}
+{"ts": "2026-12-03T03:00:05Z", "level": "info", "msg": "request completed", "status": 200, "ip": "192.0.2.55", "path": "/dashboard", "duration_ms": 230.4}
+{"ts": "2026-12-03T03:02:41Z", "level": "info", "msg": "request completed", "status": 200, "ip": "203.0.113.77", "path": "/products/42", "duration_ms": 76.8}
+{"ts": "2026-12-03T03:04:17Z", "level": "warn", "msg": "retrying upstream request", "status": 502, "path": "/api/search", "duration_ms": 640.0}

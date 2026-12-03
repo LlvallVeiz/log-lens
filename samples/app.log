@@ -1,0 +1,24 @@
+2026-12-03T01:00:05Z INFO [boot] application starting, version 1.4.2
+2026-12-03T01:00:06Z INFO [db] connected to database primary
+2026-12-03 01:00:07 DEBUG [cache] warmup started with 128 entries
+2026-12-03T01:01:12Z INFO [http] listening on port 8080
+2026-12-03 01:05:44 INFO [http] GET /health 200 in 3ms
+2026-12-03T01:10:02Z WARN [cache] cache hit ratio below 0.80 (0.74)
+2026-12-03 01:12:31 WARNING [db] slow query took 1420ms: SELECT orders
+2026-12-03T01:15:00Z INFO [jobs] nightly report job scheduled
+2026-12-03T01:20:18Z ERROR [db] connection reset by peer, retrying
+2026-12-03 01:20:19 INFO [db] reconnected after 1 retry
+2026-12-03T02:01:03Z INFO [http] GET /products 200 in 96ms
+2026-12-03T02:03:47Z DEBUG [auth] token refresh for user 1042
+2026-12-03 02:07:15 ERROR [payments] gateway timeout after 5000ms
+2026-12-03T02:07:16Z WARN [payments] falling back to secondary gateway
+2026-12-03T02:09:40Z INFO [payments] payment 8812 completed via secondary gateway
+2026-12-03 02:15:22 CRITICAL [disk] volume /data at 92% capacity
+2026-12-03T02:16:01Z INFO [disk] log rotation freed 1.2GB
+2026-12-03T03:00:00Z INFO [jobs] hourly aggregation finished in 42s
+2026-12-03 03:05:37 DEBUG [http] cache lookup key=products:42 hit
+2026-12-03T03:11:29Z ERROR [http] unhandled exception in /checkout handler
+2026-12-03T03:11:30Z INFO [http] error response 500 sent to client
+2026-12-03 03:20:14 INFO [boot] graceful shutdown requested
+this line has no timestamp or level and should be counted as malformed
+2026-13-45T99:99:99Z INFO broken timestamp line, also malformed
